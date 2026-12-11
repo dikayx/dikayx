@@ -3,7 +3,7 @@
 </h1>
 
 <p align='center'>
-  SysAdmin
+  Automation · Infrastructure · Scripting
 </p>
 
 <!-- Stats -->
@@ -55,6 +55,12 @@
   <img src="https://img.shields.io/badge/Veeam-00BB00?logo=veeam&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-4796E3?logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/NemoClaw-76B900?logo=nvidia&logoColor=white" />
 </p>
 
 </details>
